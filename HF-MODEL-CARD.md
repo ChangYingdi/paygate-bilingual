@@ -22,7 +22,7 @@ Test split uses a held-out template family never seen in training.
 | Keyword-rule baseline | 0.322 |
 | This model (multinomial NB, word+char n-grams) | **0.959** |
 
-Per-label F1: allow 0.94, review 0.94, block 1.00. Full metrics in `metrics.json`.
+Per-label F1: allow 0.94, review 0.93, block 1.00. Full metrics in `metrics.json`.
 
 ## Reproduce
 ```bash
