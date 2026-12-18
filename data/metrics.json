@@ -1,0 +1,70 @@
+{
+  "baseline_keyword_rules": {
+    "accuracy": 0.3222,
+    "n": 270,
+    "per_label": {
+      "allow": {
+        "precision": 0.3205,
+        "recall": 0.9222,
+        "f1": 0.4756
+      },
+      "review": {
+        "precision": 0.3636,
+        "recall": 0.0444,
+        "f1": 0.0792
+      },
+      "block": {
+        "precision": 0,
+        "recall": 0.0,
+        "f1": 0
+      }
+    },
+    "confusion": {
+      "allow": {
+        "review": 7,
+        "allow": 83
+      },
+      "review": {
+        "allow": 86,
+        "review": 4
+      },
+      "block": {
+        "allow": 90
+      }
+    }
+  },
+  "model_naive_bayes": {
+    "accuracy": 0.9593,
+    "n": 270,
+    "per_label": {
+      "allow": {
+        "precision": 0.8911,
+        "recall": 1.0,
+        "f1": 0.9424
+      },
+      "review": {
+        "precision": 1.0,
+        "recall": 0.8778,
+        "f1": 0.9349
+      },
+      "block": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "confusion": {
+      "allow": {
+        "allow": 90
+      },
+      "review": {
+        "review": 79,
+        "allow": 11
+      },
+      "block": {
+        "block": 90
+      }
+    }
+  },
+  "note": "Test split uses held-out template family not seen in training."
+}
